@@ -1,0 +1,18 @@
+SP ALGO VISUALIZER 
+
+Aim: I want to make a visualizer in python that gives a visual representation and a better understanding.
+
+The app will prompt the user to input a csv file containing a star shaped arrangement, (node_x - node_y - distance).
+
+Then a graph will be created from this distance matrix and displayed on the window using the network x library
+
+The user will choose their preferred method (Djikstra or Bellman Ford)
+
+The user will select the from node
+
+The user will select the to node
+
+The app will displace the path and the total distance matrix
+
+
+
